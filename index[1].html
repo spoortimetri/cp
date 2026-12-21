@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vijayapura Heritage Portal</title><link rel="stylesheet" href="style.css"></head><body>
+<section id="login"><form id="form"><h1>Vijayapura (Bijapur) Heritage Portal</h1><p>Preserving yesterday, informing tomorrow.</p>
+<label>Gmail address<input id="email" type="email" required placeholder="you@gmail.com"></label>
+<label>Portal password<input id="pass" type="password" required minlength="6"></label>
+<p class="note">Choose a new password for this site. Do not type your real Gmail password. First login creates your account on this device.</p>
+<button>Log in</button><p id="err" role="alert"></p></form></section>
+<div id="app" hidden><header><a href="#home"><b data-t="title"></b></a><nav><button id="lang">ಕನ್ನಡ</button><button id="out" data-t="logout"></button></nav></header>
+<div id="bar"><input id="q" type="search" autocomplete="off"><select id="taluk"></select><button id="go" data-t="search"></button></div>
+<div id="hist"></div><main id="view"></main></div>
+<section id="bye" hidden><div><h1>Thank you for visiting!</h1><p>ಧನ್ಯವಾದಗಳು. You are always welcome to Vijayapura. Come again soon.</p><button onclick="location.reload()">Log in again</button></div></section>
+<script src="data.js"></script><script src="search.js"></script><script src="app.js"></script></body></html>
